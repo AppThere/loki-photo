@@ -17,11 +17,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.ImageBitmap
-import app.loki.kit.ArtCanvas
-import app.loki.kit.CanvasView
-import app.loki.kit.EngineClient
-import app.loki.kit.LocalWorkspace
-import app.loki.kit.renderScaleFor
+import com.appthere.loki.kit.ArtCanvas
+import com.appthere.loki.kit.CanvasView
+import com.appthere.loki.kit.EngineClient
+import com.appthere.loki.kit.LocalWorkspace
+import com.appthere.loki.kit.renderScaleFor
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.debounce

@@ -33,12 +33,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import app.loki.kit.DockPanel
-import app.loki.kit.EngineClient
-import app.loki.kit.RailTool
-import app.loki.kit.formatNumber
-import app.loki.kit.sliderPosition
-import app.loki.kit.sliderValue
+import com.appthere.loki.kit.DockPanel
+import com.appthere.loki.kit.EngineClient
+import com.appthere.loki.kit.RailTool
+import com.appthere.loki.kit.formatNumber
+import com.appthere.loki.kit.sliderPosition
+import com.appthere.loki.kit.sliderValue
 import com.composables.icons.lucide.ChevronLeft
 import com.composables.icons.lucide.ChevronRight
 import com.composables.icons.lucide.Flag
@@ -144,16 +144,16 @@ fun OptionsBar(tool: String, tools: List<RailTool>, state: JsonElement?, run: (S
 fun ToolFooter(state: JsonElement?, run: (String, JsonObject) -> Unit) {}
 
 /** Import is the desktop's file dialog; the engine takes paths. */
-val APP_ACTIONS: List<app.loki.kit.RibbonItem> = listOf(
-    app.loki.kit.RibbonItem("app.import", "Import Photos…", ""),
-    app.loki.kit.RibbonItem("app.exportPhoto", "Export Photo…", ""),
+val APP_ACTIONS: List<com.appthere.loki.kit.RibbonItem> = listOf(
+    com.appthere.loki.kit.RibbonItem("app.import", "Import Photos…", ""),
+    com.appthere.loki.kit.RibbonItem("app.exportPhoto", "Export Photo…", ""),
 )
 val APP_ACTION_IDS: Set<String> = APP_ACTIONS.map { it.id }.toSet()
 
-fun withAppActions(tabs: List<app.loki.kit.RibbonTab>): List<app.loki.kit.RibbonTab> = app.loki.kit.addToFileMenu(tabs, APP_ACTIONS)
+fun withAppActions(tabs: List<com.appthere.loki.kit.RibbonTab>): List<com.appthere.loki.kit.RibbonTab> = com.appthere.loki.kit.addToFileMenu(tabs, APP_ACTIONS)
 
 /** Runs one of [APP_ACTIONS] (off the UI thread: it may wait on a file picker). */
-suspend fun appAction(id: String, state: JsonElement?, io: app.loki.kit.FileIo) {
+suspend fun appAction(id: String, state: JsonElement?, io: com.appthere.loki.kit.FileIo) {
     when (id) {
         "app.import" -> {
             val p = io.pick(false, "") ?: return

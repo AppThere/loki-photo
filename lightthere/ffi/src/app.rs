@@ -65,5 +65,10 @@ pub(crate) fn render(inner: &mut Inner, page: u32, scale: f32, max_pixels: u64) 
     for px in &img.data {
         rgba.extend_from_slice(px);
     }
-    Some(Rendered { width: u32::try_from(img.width).ok()?, height: u32::try_from(img.height).ok()?, pages: u32::try_from(visible.len()).unwrap_or(u32::MAX), rgba })
+    Some(Rendered {
+        width: u32::try_from(img.width).ok()?,
+        height: u32::try_from(img.height).ok()?,
+        pages: u32::try_from(visible.len()).unwrap_or(u32::MAX),
+        rgba,
+    })
 }
