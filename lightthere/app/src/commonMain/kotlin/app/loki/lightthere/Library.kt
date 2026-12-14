@@ -35,8 +35,8 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import app.loki.kit.ChoiceChip
-import app.loki.kit.ToggleChip
+import com.appthere.loki.kit.ChoiceChip
+import com.appthere.loki.kit.ToggleChip
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
